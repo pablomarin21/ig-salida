@@ -1,0 +1,85 @@
+# Instagram en piloto automático (WealthMaia). Va en el repo PÚBLICO pablomarin21/ig-salida.
+# La cola y el código están en el repo privado contendio-wealthmaoa (carpeta ig-autopilot).
+# Variable del repo IG_MODO: «simulacion» (no publica) o «publicar». Fichero PAUSA en este repo = no hace nada.
+name: ig-publicar
+on:
+  schedule:
+    - cron: "7,22,37,52 7-20 * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        type: choice
+        options: [simulacion, publicar]
+        default: simulacion
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+concurrency:
+  group: ig-publicar
+  cancel-in-progress: false
+env:
+  IG_MODO: ${{ inputs.modo || vars.IG_MODO || 'simulacion' }}
+  COLA: pablomarin21/contendio-wealthmaoa
+jobs:
+  decidir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      hay: ${{ steps.plan.outputs.hay }}
+      aloja: ${{ steps.plan.outputs.aloja }}
+      plan: ${{ steps.plan.outputs.plan }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          gh repo clone "$COLA" motor -- --depth 1 --filter=blob:none --sparse -q
+          git -C motor sparse-checkout set ig-autopilot
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+      - id: plan
+        run: python3 motor/ig-autopilot/publish.py decidir --estado estado --salida _site
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          IG_TOKEN: ${{ secrets.IGSECRET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name ig-autopilot && git config user.email ig-autopilot@users.noreply.github.com
+          git add estado
+          git diff --cached --quiet || { git commit -qm "Token de Instagram" && git pull -q --rebase origin main && git push -q origin HEAD:main; }
+      - if: steps.plan.outputs.aloja == 'true'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+          retention-days: 1
+  publicar:
+    needs: decidir
+    if: needs.decidir.outputs.hay == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          gh repo clone "$COLA" motor -- --depth 1 --filter=blob:none --sparse -q
+          git -C motor sparse-checkout set ig-autopilot
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+      - id: deploy
+        if: needs.decidir.outputs.aloja == 'true'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - run: python3 motor/ig-autopilot/publish.py publicar --estado estado
+        env:
+          PLAN: ${{ needs.decidir.outputs.plan }}
+          PAGES_URL: ${{ steps.deploy.outputs.page_url }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          IG_TOKEN: ${{ secrets.IGSECRET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - if: always()
+        run: |
+          git config user.name ig-autopilot && git config user.email ig-autopilot@users.noreply.github.com
+          git add estado
+          git diff --cached --quiet || { git commit -qm "Registro de Instagram" && git pull -q --rebase origin main && git push -q origin HEAD:main; }
