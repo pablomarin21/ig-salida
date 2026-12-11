@@ -34,6 +34,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: |
           gh repo clone "$COLA" motor -- --depth 1 --filter=blob:none --sparse -q
+          git -C motor config credential.helper '!gh auth git-credential'  # la descarga parcial pide el token otra vez
           git -C motor sparse-checkout set ig-autopilot
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
@@ -64,6 +65,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: |
           gh repo clone "$COLA" motor -- --depth 1 --filter=blob:none --sparse -q
+          git -C motor config credential.helper '!gh auth git-credential'  # la descarga parcial pide el token otra vez
           git -C motor sparse-checkout set ig-autopilot
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
