@@ -68,6 +68,12 @@
       "titulo": "¿Y el resumen de tu dinero?",
       "fecha": "2026-12-11T15:00+01:00",
       "error": "Instagram 400: API access blocked. (code 200, subcode 5258005, fbtrace AmnX1OPBfr24GLPXPlLG8rI)"
+    },
+    {
+      "id": "reel-y-el-resumen-de-tu-dinero-557b5c",
+      "titulo": "¿Y el resumen de tu dinero?",
+      "fecha": "2026-12-11T15:20+01:00",
+      "error": "Instagram 400: API access blocked. (code 200, subcode 5258005, fbtrace AZ-kGCsMJnGPKlWuB6oONXe)"
     }
   ]
 }
