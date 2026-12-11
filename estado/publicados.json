@@ -75,5 +75,6 @@
       "fecha": "2026-12-11T15:20+01:00",
       "error": "Instagram 400: API access blocked. (code 200, subcode 5258005, fbtrace AZ-kGCsMJnGPKlWuB6oONXe)"
     }
-  ]
+  ],
+  "bloqueo_meta": "2026-12-11T16:51+01:00"
 }
