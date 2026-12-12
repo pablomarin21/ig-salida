@@ -2,15 +2,15 @@
 
 **Seguidores: 958** (-2 desde el 11-12)
 
-Actualizado: 12-12-2026 22:07 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 23:59 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
-| 12-12 21:27 | piloto | reel | [1,1 billones parados en el banco](https://www.instagram.com/reel/Dg3KI6-Niwt/) | 0 | 0 | 88 |
+| 12-12 21:27 | piloto | reel | [1,1 billones parados en el banco](https://www.instagram.com/reel/Dg3KI6-Niwt/) | 1 | 0 | 134 |
 | 12-12 20:53 | a mano | carrusel | [—](https://www.instagram.com/p/Dg3GZJtCLQB/) | 1 | 0 | — |
-| 12-12 20:05 | piloto | reel | [¿Qué haces con la paga extra?](https://www.instagram.com/reel/Dg3AwA9hIxn/) | 1 | 0 | 73 |
+| 12-12 20:05 | piloto | reel | [¿Qué haces con la paga extra?](https://www.instagram.com/reel/Dg3AwA9hIxn/) | 2 | 0 | 139 |
 | 12-12 18:02 | piloto | reel | [El rally de Papá Noel](https://www.instagram.com/reel/Dg2ysM1hjcM/) | 0 | 0 | — |
-| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 44 |
+| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 46 |
 | 12-12 14:01 | piloto | reel | [A tus padres el plazo fijo les daba un 9,5 %](https://www.instagram.com/reel/Dg2XDEYhC2Y/) | 0 | 0 | — |
 | 12-12 12:27 | piloto | reel | [Plan de pensiones antes del 31 de diciembre](https://www.instagram.com/reel/Dg2MUtiyf5F/) | 2 | 0 | — |
 | 12-12 12:17 | a mano | carrusel | [—](https://www.instagram.com/p/Dg2LTK9CFWC/) | 0 | 0 | — |
