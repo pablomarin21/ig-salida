@@ -1,11 +1,30 @@
 {
-  "actualizado": "2026-12-12T20:03+01:00",
+  "actualizado": "2026-12-12T21:05+01:00",
   "seguidores": 958,
   "seguidores_por_dia": {
     "2026-12-11": 960,
     "2026-12-12": 958
   },
   "posts": [
+    {
+      "fecha": "2026-12-12T20:53+01:00",
+      "de": "a mano",
+      "tipo": "carrusel",
+      "pieza": "",
+      "likes": 1,
+      "comentarios": 0,
+      "enlace": "https://www.instagram.com/p/Dg3GZJtCLQB/"
+    },
+    {
+      "fecha": "2026-12-12T20:05+01:00",
+      "de": "piloto",
+      "tipo": "reel",
+      "pieza": "¿Qué haces con la paga extra?",
+      "likes": 0,
+      "comentarios": 0,
+      "enlace": "https://www.instagram.com/reel/Dg3AwA9hIxn/",
+      "vistas": 52
+    },
     {
       "fecha": "2026-12-12T18:02+01:00",
       "de": "piloto",
@@ -183,8 +202,7 @@
       "pieza": "",
       "likes": 0,
       "comentarios": 0,
-      "enlace": "https://www.instagram.com/reel/Dgs1-aaoEkT/",
-      "vistas": null
+      "enlace": "https://www.instagram.com/reel/Dgs1-aaoEkT/"
     },
     {
       "fecha": "2026-12-08T14:07+01:00",
@@ -446,24 +464,6 @@
       "likes": 3,
       "comentarios": 0,
       "enlace": "https://www.instagram.com/reel/DgaDbC1oNap/"
-    },
-    {
-      "fecha": "2026-12-01T14:08+01:00",
-      "de": "a mano",
-      "tipo": "reel",
-      "pieza": "",
-      "likes": 4,
-      "comentarios": 0,
-      "enlace": "https://www.instagram.com/reel/DgaDTgIoz4O/"
-    },
-    {
-      "fecha": "2026-12-01T09:42+01:00",
-      "de": "a mano",
-      "tipo": "carrusel",
-      "pieza": "Wall Street pierde un 3 % en noviembre, el IBEX gana un 4 % y Reuters ",
-      "likes": 9,
-      "comentarios": 0,
-      "enlace": "https://www.instagram.com/p/DgZk5xRCGks/"
     }
   ]
 }

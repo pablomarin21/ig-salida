@@ -2,10 +2,12 @@
 
 **Seguidores: 958** (-2 desde el 11-12)
 
-Actualizado: 12-12-2026 20:03 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 21:05 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
+| 12-12 20:53 | a mano | carrusel | [—](https://www.instagram.com/p/Dg3GZJtCLQB/) | 1 | 0 | — |
+| 12-12 20:05 | piloto | reel | [¿Qué haces con la paga extra?](https://www.instagram.com/reel/Dg3AwA9hIxn/) | 0 | 0 | 52 |
 | 12-12 18:02 | piloto | reel | [El rally de Papá Noel](https://www.instagram.com/reel/Dg2ysM1hjcM/) | 0 | 0 | — |
 | 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 44 |
 | 12-12 14:01 | piloto | reel | [A tus padres el plazo fijo les daba un 9,5 %](https://www.instagram.com/reel/Dg2XDEYhC2Y/) | 0 | 0 | — |
@@ -54,5 +56,3 @@ Actualizado: 12-12-2026 20:03 (cada hora). «piloto» = lo publica el piloto aut
 | 01-12 20:59 | a mano | carrusel | [—](https://www.instagram.com/p/DgaySwfiAdX/) | 8 | 0 | — |
 | 01-12 17:41 | a mano | carrusel | [ensen Huang, restituido como CEO de Nvidia tras dimitir, se enfrenta a](https://www.instagram.com/p/DgaboaqiFSx/) | 10 | 0 | — |
 | 01-12 14:10 | a mano | reel | [—](https://www.instagram.com/reel/DgaDbC1oNap/) | 3 | 0 | — |
-| 01-12 14:08 | a mano | reel | [—](https://www.instagram.com/reel/DgaDTgIoz4O/) | 4 | 0 | — |
-| 01-12 09:42 | a mano | carrusel | [Wall Street pierde un 3 % en noviembre, el IBEX gana un 4 % y Reuters ](https://www.instagram.com/p/DgZk5xRCGks/) | 9 | 0 | — |
