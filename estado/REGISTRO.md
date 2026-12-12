@@ -4,6 +4,7 @@ Lo escribe el piloto automático después de cada post.
 
 | Fecha | Línea | Tipo | Pieza | Enlace |
 |---|---|---|---|---|
+| 12-12-2026 13:59 | Vender | reel | A tus padres el plazo fijo les daba un 9,5 % | https://www.instagram.com/reel/Dg2XDEYhC2Y/ |
 | 12-12-2026 12:25 | Educativo | reel | Plan de pensiones antes del 31 de diciembre | https://www.instagram.com/reel/Dg2MUtiyf5F/ |
 | 12-12-2026 11:24 | Educativo | reel | El jueves decide el BCE, y esto te toca | https://www.instagram.com/reel/Dg2FRkrt8GB/ |
 | 11-12-2026 21:09 | Vender | reel | ¿Y el resumen de tu dinero? | https://www.instagram.com/reel/Dg0jjXlhjRP/ |
