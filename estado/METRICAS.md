@@ -2,12 +2,13 @@
 
 **Seguidores: 958** (-2 desde el 11-12)
 
-Actualizado: 12-12-2026 21:05 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 22:07 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
+| 12-12 21:27 | piloto | reel | [1,1 billones parados en el banco](https://www.instagram.com/reel/Dg3KI6-Niwt/) | 0 | 0 | 88 |
 | 12-12 20:53 | a mano | carrusel | [—](https://www.instagram.com/p/Dg3GZJtCLQB/) | 1 | 0 | — |
-| 12-12 20:05 | piloto | reel | [¿Qué haces con la paga extra?](https://www.instagram.com/reel/Dg3AwA9hIxn/) | 0 | 0 | 52 |
+| 12-12 20:05 | piloto | reel | [¿Qué haces con la paga extra?](https://www.instagram.com/reel/Dg3AwA9hIxn/) | 1 | 0 | 73 |
 | 12-12 18:02 | piloto | reel | [El rally de Papá Noel](https://www.instagram.com/reel/Dg2ysM1hjcM/) | 0 | 0 | — |
 | 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 44 |
 | 12-12 14:01 | piloto | reel | [A tus padres el plazo fijo les daba un 9,5 %](https://www.instagram.com/reel/Dg2XDEYhC2Y/) | 0 | 0 | — |
@@ -18,14 +19,14 @@ Actualizado: 12-12-2026 21:05 (cada hora). «piloto» = lo publica el piloto aut
 | 11-12 14:01 | piloto | carrusel | [Resumen del mercado, Wall Street cae un 3 % y el mercado se pregunta quién paga la IA](https://www.instagram.com/p/DgzyYRZlHq4/) | 0 | 0 | — |
 | 11-12 12:56 | piloto | carrusel | [Bonos se disparan y la IA hunde la tecnología](https://www.instagram.com/p/Dgzq-VYFAC1/) | 1 | 0 | — |
 | 11-12 11:55 | piloto | carrusel | [La Fed sube los tipos al 4–4,25 %](https://www.instagram.com/p/Dgzj9EWjCwR/) | 1 | 0 | — |
-| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 251 |
+| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 252 |
 | 11-12 10:33 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaqyViIMI/) | 5 | 2 | — |
 | 11-12 10:28 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaIzViKht/) | 1 | 0 | — |
 | 10-12 19:10 | a mano | carrusel | [—](https://www.instagram.com/p/Dgxw_u4CPYE/) | 2 | 0 | — |
 | 10-12 10:23 | a mano | carrusel | [—](https://www.instagram.com/p/Dgw0xcmCK3H/) | 2 | 0 | — |
 | 09-12 14:19 | a mano | carrusel | [—](https://www.instagram.com/p/Dguq5_tiHG3/) | 3 | 0 | — |
 | 09-12 11:33 | a mano | carrusel | [—](https://www.instagram.com/p/DguX6jFiKKk/) | 5 | 0 | — |
-| 08-12 21:18 | a mano | reel | [—](https://www.instagram.com/reel/Dgs2FIWo50F/) | 0 | 0 | 0 |
+| 08-12 21:18 | a mano | reel | [—](https://www.instagram.com/reel/Dgs2FIWo50F/) | 0 | 0 | — |
 | 08-12 21:18 | a mano | reel | [—](https://www.instagram.com/reel/Dgs1-aaoEkT/) | 0 | 0 | — |
 | 08-12 14:07 | a mano | carrusel | [—](https://www.instagram.com/p/DgsEtswCASM/) | 1 | 0 | — |
 | 07-12 22:36 | a mano | carrusel | [—](https://www.instagram.com/p/DgqaM5_CHm0/) | 10 | 0 | — |
@@ -55,4 +56,3 @@ Actualizado: 12-12-2026 21:05 (cada hora). «piloto» = lo publica el piloto aut
 | 02-12 10:49 | a mano | carrusel | [Muere Warren Buffett a los 96 años. Y en los mercados: el petróleo se ](https://www.instagram.com/p/DgcRWwPiD6k/) | 12 | 0 | — |
 | 01-12 20:59 | a mano | carrusel | [—](https://www.instagram.com/p/DgaySwfiAdX/) | 8 | 0 | — |
 | 01-12 17:41 | a mano | carrusel | [ensen Huang, restituido como CEO de Nvidia tras dimitir, se enfrenta a](https://www.instagram.com/p/DgaboaqiFSx/) | 10 | 0 | — |
-| 01-12 14:10 | a mano | reel | [—](https://www.instagram.com/reel/DgaDbC1oNap/) | 3 | 0 | — |
