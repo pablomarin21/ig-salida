@@ -1,8 +1,8 @@
 # Resultados en Instagram
 
-**Seguidores: 958** (-2 desde el 11-12)
+**Seguidores: 959** (-1 desde el 11-12)
 
-Actualizado: 12-12-2026 14:55 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 15:58 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Actualizado: 12-12-2026 14:55 (cada hora). «piloto» = lo publica el piloto aut
 | 11-12 21:12 | piloto | reel | [¿Y el resumen de tu dinero?](https://www.instagram.com/reel/Dg0jjXlhjRP/) | 2 | 0 | — |
 | 11-12 14:01 | piloto | carrusel | [Resumen del mercado, Wall Street cae un 3 % y el mercado se pregunta quién paga la IA](https://www.instagram.com/p/DgzyYRZlHq4/) | 0 | 0 | — |
 | 11-12 12:56 | piloto | carrusel | [Bonos se disparan y la IA hunde la tecnología](https://www.instagram.com/p/Dgzq-VYFAC1/) | 1 | 0 | — |
-| 11-12 11:55 | piloto | carrusel | [La Fed sube los tipos al 4–4,25 %](https://www.instagram.com/p/Dgzj9EWjCwR/) | 0 | 0 | — |
+| 11-12 11:55 | piloto | carrusel | [La Fed sube los tipos al 4–4,25 %](https://www.instagram.com/p/Dgzj9EWjCwR/) | 1 | 0 | — |
 | 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 250 |
 | 11-12 10:33 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaqyViIMI/) | 5 | 2 | — |
 | 11-12 10:28 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaIzViKht/) | 0 | 0 | — |
