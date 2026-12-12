@@ -2,11 +2,12 @@
 
 **Seguidores: 958** (-2 desde el 11-12)
 
-Actualizado: 12-12-2026 18:00 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 19:03 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
-| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 24 |
+| 12-12 18:02 | piloto | reel | [El rally de Papá Noel](https://www.instagram.com/reel/Dg2ysM1hjcM/) | 0 | 0 | — |
+| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 36 |
 | 12-12 14:01 | piloto | reel | [A tus padres el plazo fijo les daba un 9,5 %](https://www.instagram.com/reel/Dg2XDEYhC2Y/) | 0 | 0 | — |
 | 12-12 12:27 | piloto | reel | [Plan de pensiones antes del 31 de diciembre](https://www.instagram.com/reel/Dg2MUtiyf5F/) | 2 | 0 | — |
 | 12-12 12:17 | a mano | carrusel | [—](https://www.instagram.com/p/Dg2LTK9CFWC/) | 0 | 0 | — |
@@ -15,7 +16,7 @@ Actualizado: 12-12-2026 18:00 (cada hora). «piloto» = lo publica el piloto aut
 | 11-12 14:01 | piloto | carrusel | [Resumen del mercado, Wall Street cae un 3 % y el mercado se pregunta quién paga la IA](https://www.instagram.com/p/DgzyYRZlHq4/) | 0 | 0 | — |
 | 11-12 12:56 | piloto | carrusel | [Bonos se disparan y la IA hunde la tecnología](https://www.instagram.com/p/Dgzq-VYFAC1/) | 1 | 0 | — |
 | 11-12 11:55 | piloto | carrusel | [La Fed sube los tipos al 4–4,25 %](https://www.instagram.com/p/Dgzj9EWjCwR/) | 1 | 0 | — |
-| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 250 |
+| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 251 |
 | 11-12 10:33 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaqyViIMI/) | 5 | 2 | — |
 | 11-12 10:28 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaIzViKht/) | 1 | 0 | — |
 | 10-12 19:10 | a mano | carrusel | [—](https://www.instagram.com/p/Dgxw_u4CPYE/) | 2 | 0 | — |
@@ -32,7 +33,7 @@ Actualizado: 12-12-2026 18:00 (cada hora). «piloto» = lo publica el piloto aut
 | 07-12 12:14 | a mano | reel | [—](https://www.instagram.com/reel/DgpTAf8ox13/) | 8 | 0 | — |
 | 06-12 18:01 | a mano | reel | [—](https://www.instagram.com/reel/DgnV4oHoPbR/) | 7 | 0 | — |
 | 06-12 12:35 | a mano | carrusel | [—](https://www.instagram.com/p/DgmwpxtiPgj/) | 6 | 0 | — |
-| 05-12 12:07 | a mano | carrusel | [—](https://www.instagram.com/p/DgkIl-lCPZs/) | 12 | 1 | — |
+| 05-12 12:07 | a mano | carrusel | [—](https://www.instagram.com/p/DgkIl-lCPZs/) | 12 | 0 | — |
 | 04-12 21:12 | a mano | carrusel | [—](https://www.instagram.com/p/DgiiPfECG4D/) | 8 | 0 | — |
 | 04-12 10:23 | a mano | carrusel | [OpenAI vende menos de lo previsto y la IA vuelve a hundir las bolsas d](https://www.instagram.com/p/DghX-G0CIEo/) | 8 | 0 | — |
 | 03-12 21:54 | a mano | reel | [—](https://www.instagram.com/reel/DggCOc6o0YU/) | 0 | 0 | — |
@@ -55,4 +56,3 @@ Actualizado: 12-12-2026 18:00 (cada hora). «piloto» = lo publica el piloto aut
 | 01-12 14:10 | a mano | reel | [—](https://www.instagram.com/reel/DgaDbC1oNap/) | 3 | 0 | — |
 | 01-12 14:08 | a mano | reel | [—](https://www.instagram.com/reel/DgaDTgIoz4O/) | 4 | 0 | — |
 | 01-12 09:42 | a mano | carrusel | [Wall Street pierde un 3 % en noviembre, el IBEX gana un 4 % y Reuters ](https://www.instagram.com/p/DgZk5xRCGks/) | 9 | 0 | — |
-| 30-11 21:20 | a mano | reel | [—](https://www.instagram.com/reel/DgYP74soXRO/) | 8 | 0 | — |
