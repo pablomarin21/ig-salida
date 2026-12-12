@@ -4,6 +4,7 @@ Lo escribe el piloto automático después de cada post.
 
 | Fecha | Línea | Tipo | Pieza | Enlace |
 |---|---|---|---|---|
+| 12-12-2026 20:03 | Vender | reel | ¿Qué haces con la paga extra? | https://www.instagram.com/reel/Dg3AwA9hIxn/ |
 | 12-12-2026 18:01 | Educativo | reel | El rally de Papá Noel | https://www.instagram.com/reel/Dg2ysM1hjcM/ |
 | 12-12-2026 16:38 | Educativo | reel | La Lotería de Navidad, con números | https://www.instagram.com/reel/Dg2pS07uHoB/ |
 | 12-12-2026 13:59 | Vender | reel | A tus padres el plazo fijo les daba un 9,5 % | https://www.instagram.com/reel/Dg2XDEYhC2Y/ |
