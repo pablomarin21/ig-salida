@@ -141,6 +141,22 @@
       "hueco": "educativo",
       "pareja": null,
       "cancion": "Christmas Joy — Vladimir Takinov (tendencia)"
+    },
+    {
+      "id": "reel-el-rally-de-papa-noel-a93cdb",
+      "titulo": "El rally de Papá Noel",
+      "linea": "educativo",
+      "tipo": "reel",
+      "categoria": "Vídeos/Actualidad",
+      "fecha": "2026-12-12T18:01+01:00",
+      "permalink": "https://www.instagram.com/reel/Dg2ysM1hjcM/",
+      "media_id": "18068875889553349",
+      "md5": "9677020ff54e8fe7f872f87c81b47f47",
+      "drive_id": "1Fl4CQQjzI2OkYOP_vUx4a-e2tA8hWTBM",
+      "llegada": "2026-12-10T11:57+01:00",
+      "hueco": "educativo",
+      "pareja": null,
+      "cancion": "VOGUE (feat. Tame Impala & FKA Twigs) — Don Toliver (tendencia)"
     }
   ],
   "pendiente": null,
@@ -177,6 +193,7 @@
     "Jingle Bell Rock — Bobby Helms": "2026-12-12",
     "Last Christmas — Wham!": "2026-12-12",
     "It's Beginning to Look a Lot like Christmas — Michael Bublé": "2026-12-12",
-    "Santa Tell Me — Ariana Grande": "2026-12-12"
+    "Santa Tell Me — Ariana Grande": "2026-12-12",
+    "All I Want for Christmas Is You — Mariah Carey": "2026-12-12"
   }
 }
