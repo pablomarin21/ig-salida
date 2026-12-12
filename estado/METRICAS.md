@@ -2,10 +2,11 @@
 
 **Seguidores: 958** (-2 desde el 11-12)
 
-Actualizado: 12-12-2026 13:58 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 14:55 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
+| 12-12 14:01 | piloto | reel | [A tus padres el plazo fijo les daba un 9,5 %](https://www.instagram.com/reel/Dg2XDEYhC2Y/) | 0 | 0 | — |
 | 12-12 12:27 | piloto | reel | [Plan de pensiones antes del 31 de diciembre](https://www.instagram.com/reel/Dg2MUtiyf5F/) | 2 | 0 | — |
 | 12-12 12:17 | a mano | carrusel | [—](https://www.instagram.com/p/Dg2LTK9CFWC/) | 0 | 0 | — |
 | 12-12 11:25 | piloto | reel | [El jueves decide el BCE, y esto te toca](https://www.instagram.com/reel/Dg2FRkrt8GB/) | 1 | 0 | — |
@@ -13,7 +14,7 @@ Actualizado: 12-12-2026 13:58 (cada hora). «piloto» = lo publica el piloto aut
 | 11-12 14:01 | piloto | carrusel | [Resumen del mercado, Wall Street cae un 3 % y el mercado se pregunta quién paga la IA](https://www.instagram.com/p/DgzyYRZlHq4/) | 0 | 0 | — |
 | 11-12 12:56 | piloto | carrusel | [Bonos se disparan y la IA hunde la tecnología](https://www.instagram.com/p/Dgzq-VYFAC1/) | 1 | 0 | — |
 | 11-12 11:55 | piloto | carrusel | [La Fed sube los tipos al 4–4,25 %](https://www.instagram.com/p/Dgzj9EWjCwR/) | 0 | 0 | — |
-| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 249 |
+| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 250 |
 | 11-12 10:33 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaqyViIMI/) | 5 | 2 | — |
 | 11-12 10:28 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaIzViKht/) | 0 | 0 | — |
 | 10-12 19:10 | a mano | carrusel | [—](https://www.instagram.com/p/Dgxw_u4CPYE/) | 2 | 0 | — |
@@ -55,4 +56,3 @@ Actualizado: 12-12-2026 13:58 (cada hora). «piloto» = lo publica el piloto aut
 | 01-12 09:42 | a mano | carrusel | [Wall Street pierde un 3 % en noviembre, el IBEX gana un 4 % y Reuters ](https://www.instagram.com/p/DgZk5xRCGks/) | 9 | 0 | — |
 | 30-11 21:20 | a mano | reel | [—](https://www.instagram.com/reel/DgYP74soXRO/) | 8 | 0 | — |
 | 30-11 17:20 | a mano | reel | [Javier trabajó 25 años y juntó 500.000 €. Fue a su banco y le dijeron:](https://www.instagram.com/reel/DgX0ZKEI1JB/) | 31 | 0 | — |
-| 30-11 13:07 | a mano | carrusel | [El PP gana las elecciones y el IBEX abre con un salto del 1,2 % 🗳️📈](https://www.instagram.com/p/DgXXgRgiHor/) | 11 | 0 | — |

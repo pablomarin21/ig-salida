@@ -1,11 +1,21 @@
 {
-  "actualizado": "2026-12-12T13:58+01:00",
+  "actualizado": "2026-12-12T14:55+01:00",
   "seguidores": 958,
   "seguidores_por_dia": {
     "2026-12-11": 960,
     "2026-12-12": 958
   },
   "posts": [
+    {
+      "fecha": "2026-12-12T14:01+01:00",
+      "de": "piloto",
+      "tipo": "reel",
+      "pieza": "A tus padres el plazo fijo les daba un 9,5 %",
+      "likes": 0,
+      "comentarios": 0,
+      "enlace": "https://www.instagram.com/reel/Dg2XDEYhC2Y/",
+      "vistas": null
+    },
     {
       "fecha": "2026-12-12T12:27+01:00",
       "de": "piloto",
@@ -80,7 +90,7 @@
       "likes": 0,
       "comentarios": 0,
       "enlace": "https://www.instagram.com/reel/DgzayJ4ygeh/",
-      "vistas": 249
+      "vistas": 250
     },
     {
       "fecha": "2026-12-11T10:33+01:00",
@@ -452,15 +462,6 @@
       "likes": 31,
       "comentarios": 0,
       "enlace": "https://www.instagram.com/reel/DgX0ZKEI1JB/"
-    },
-    {
-      "fecha": "2026-11-30T13:07+01:00",
-      "de": "a mano",
-      "tipo": "carrusel",
-      "pieza": "El PP gana las elecciones y el IBEX abre con un salto del 1,2 % 🗳️📈",
-      "likes": 11,
-      "comentarios": 0,
-      "enlace": "https://www.instagram.com/p/DgXXgRgiHor/"
     }
   ]
 }
