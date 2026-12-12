@@ -4,6 +4,7 @@ Lo escribe el piloto automático después de cada post.
 
 | Fecha | Línea | Tipo | Pieza | Enlace |
 |---|---|---|---|---|
+| 12-12-2026 11:24 | Educativo | reel | El jueves decide el BCE, y esto te toca | https://www.instagram.com/reel/Dg2FRkrt8GB/ |
 | 11-12-2026 21:09 | Vender | reel | ¿Y el resumen de tu dinero? | https://www.instagram.com/reel/Dg0jjXlhjRP/ |
 | 11-12-2026 13:56 | Noticia | carrusel | Resumen del mercado, Wall Street cae un 3 % y el mercado se pregunta quién paga la IA | https://www.instagram.com/p/DgzyYRZlHq4/ |
 | 11-12-2026 12:53 | Noticia | carrusel | Bonos se disparan y la IA hunde la tecnología | https://www.instagram.com/p/Dgzq-VYFAC1/ |

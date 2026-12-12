@@ -76,6 +76,23 @@
       "pareja": null,
       "cancion": "Farolito (Little Star) — Gloria Estefan (tendencia)",
       "historia": "18153589801483725"
+    },
+    {
+      "id": "reel-el-jueves-decide-el-bce-y-esto-te-toca-974858",
+      "titulo": "El jueves decide el BCE, y esto te toca",
+      "linea": "educativo",
+      "tipo": "reel",
+      "categoria": "Vídeos/Actualidad",
+      "fecha": "2026-12-12T11:24+01:00",
+      "permalink": "https://www.instagram.com/reel/Dg2FRkrt8GB/",
+      "media_id": "18138387850677758",
+      "md5": "03e26737cae147f95d9b73d87dcf9086",
+      "drive_id": "124gcRl6HRFT0-Onsr2GBY-gOyq8AuZ3u",
+      "llegada": "2026-12-10T10:22+01:00",
+      "hueco": "educativo",
+      "pareja": null,
+      "cancion": "Vintage December — Peaceful Reveries (tendencia)",
+      "historia": "18120449621520482"
     }
   ],
   "pendiente": null,
@@ -96,5 +113,11 @@
   "bloqueo_meta": null,
   "ya_en_la_cuenta": {
     "reel-maia-vigila-tu-cartera-24-7-8f5c72": "https://www.instagram.com/reel/DgdD8m4Ivui/"
+  },
+  "audio_ig_no_hay": {
+    "Memory Reboot — VØJ": "2026-12-12",
+    "Time — Hans Zimmer": "2026-12-12",
+    "METAMORPHOSIS — INTERWORLD": "2026-12-12",
+    "Experience — Ludovico Einaudi": "2026-12-12"
   }
 }
