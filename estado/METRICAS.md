@@ -2,11 +2,13 @@
 
 **Seguidores: 959** (-1 desde el 11-12)
 
-Actualizado: 12-12-2026 11:22 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 12:25 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
-| 11-12 21:12 | piloto | reel | [¿Y el resumen de tu dinero?](https://www.instagram.com/reel/Dg0jjXlhjRP/) | 2 | 0 | 131 |
+| 12-12 12:17 | a mano | carrusel | [—](https://www.instagram.com/p/Dg2LTK9CFWC/) | 0 | 0 | — |
+| 12-12 11:25 | piloto | reel | [El jueves decide el BCE, y esto te toca](https://www.instagram.com/reel/Dg2FRkrt8GB/) | 1 | 0 | — |
+| 11-12 21:12 | piloto | reel | [¿Y el resumen de tu dinero?](https://www.instagram.com/reel/Dg0jjXlhjRP/) | 2 | 0 | — |
 | 11-12 14:01 | piloto | carrusel | [Resumen del mercado, Wall Street cae un 3 % y el mercado se pregunta quién paga la IA](https://www.instagram.com/p/DgzyYRZlHq4/) | 0 | 0 | — |
 | 11-12 12:56 | piloto | carrusel | [Bonos se disparan y la IA hunde la tecnología](https://www.instagram.com/p/Dgzq-VYFAC1/) | 1 | 0 | — |
 | 11-12 11:55 | piloto | carrusel | [La Fed sube los tipos al 4–4,25 %](https://www.instagram.com/p/Dgzj9EWjCwR/) | 0 | 0 | — |
@@ -27,7 +29,7 @@ Actualizado: 12-12-2026 11:22 (cada hora). «piloto» = lo publica el piloto aut
 | 07-12 12:14 | a mano | reel | [—](https://www.instagram.com/reel/DgpTAf8ox13/) | 8 | 0 | — |
 | 06-12 18:01 | a mano | reel | [—](https://www.instagram.com/reel/DgnV4oHoPbR/) | 7 | 0 | — |
 | 06-12 12:35 | a mano | carrusel | [—](https://www.instagram.com/p/DgmwpxtiPgj/) | 6 | 0 | — |
-| 05-12 12:07 | a mano | carrusel | [—](https://www.instagram.com/p/DgkIl-lCPZs/) | 12 | 0 | — |
+| 05-12 12:07 | a mano | carrusel | [—](https://www.instagram.com/p/DgkIl-lCPZs/) | 12 | 1 | — |
 | 04-12 21:12 | a mano | carrusel | [—](https://www.instagram.com/p/DgiiPfECG4D/) | 8 | 0 | — |
 | 04-12 10:23 | a mano | carrusel | [OpenAI vende menos de lo previsto y la IA vuelve a hundir las bolsas d](https://www.instagram.com/p/DghX-G0CIEo/) | 8 | 0 | — |
 | 03-12 21:54 | a mano | reel | [—](https://www.instagram.com/reel/DggCOc6o0YU/) | 0 | 0 | — |
@@ -54,5 +56,3 @@ Actualizado: 12-12-2026 11:22 (cada hora). «piloto» = lo publica el piloto aut
 | 30-11 17:20 | a mano | reel | [Javier trabajó 25 años y juntó 500.000 €. Fue a su banco y le dijeron:](https://www.instagram.com/reel/DgX0ZKEI1JB/) | 31 | 0 | — |
 | 30-11 13:07 | a mano | carrusel | [El PP gana las elecciones y el IBEX abre con un salto del 1,2 % 🗳️📈](https://www.instagram.com/p/DgXXgRgiHor/) | 11 | 0 | — |
 | 30-11 11:24 | a mano | carrusel | [El petróleo cae un 15 % en noviembre, Nvidia un 26 % y Japón prepara o](https://www.instagram.com/p/DgXLuSACF3n/) | 9 | 0 | — |
-| 29-11 18:17 | a mano | carrusel | [—](https://www.instagram.com/p/DgVWMDpiA9t/) | 10 | 0 | — |
-| 29-11 10:34 | a mano | reel | [—](https://www.instagram.com/reel/DgUhNU5IDfM/) | 6 | 0 | — |
