@@ -1,11 +1,12 @@
 # Resultados en Instagram
 
-**Seguidores: 959** (-1 desde el 11-12)
+**Seguidores: 958** (-2 desde el 11-12)
 
-Actualizado: 12-12-2026 12:25 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 13:58 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
+| 12-12 12:27 | piloto | reel | [Plan de pensiones antes del 31 de diciembre](https://www.instagram.com/reel/Dg2MUtiyf5F/) | 2 | 0 | — |
 | 12-12 12:17 | a mano | carrusel | [—](https://www.instagram.com/p/Dg2LTK9CFWC/) | 0 | 0 | — |
 | 12-12 11:25 | piloto | reel | [El jueves decide el BCE, y esto te toca](https://www.instagram.com/reel/Dg2FRkrt8GB/) | 1 | 0 | — |
 | 11-12 21:12 | piloto | reel | [¿Y el resumen de tu dinero?](https://www.instagram.com/reel/Dg0jjXlhjRP/) | 2 | 0 | — |
@@ -55,4 +56,3 @@ Actualizado: 12-12-2026 12:25 (cada hora). «piloto» = lo publica el piloto aut
 | 30-11 21:20 | a mano | reel | [—](https://www.instagram.com/reel/DgYP74soXRO/) | 8 | 0 | — |
 | 30-11 17:20 | a mano | reel | [Javier trabajó 25 años y juntó 500.000 €. Fue a su banco y le dijeron:](https://www.instagram.com/reel/DgX0ZKEI1JB/) | 31 | 0 | — |
 | 30-11 13:07 | a mano | carrusel | [El PP gana las elecciones y el IBEX abre con un salto del 1,2 % 🗳️📈](https://www.instagram.com/p/DgXXgRgiHor/) | 11 | 0 | — |
-| 30-11 11:24 | a mano | carrusel | [El petróleo cae un 15 % en noviembre, Nvidia un 26 % y Japón prepara o](https://www.instagram.com/p/DgXLuSACF3n/) | 9 | 0 | — |

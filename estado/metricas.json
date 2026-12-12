@@ -1,11 +1,21 @@
 {
-  "actualizado": "2026-12-12T12:25+01:00",
-  "seguidores": 959,
+  "actualizado": "2026-12-12T13:58+01:00",
+  "seguidores": 958,
   "seguidores_por_dia": {
     "2026-12-11": 960,
-    "2026-12-12": 959
+    "2026-12-12": 958
   },
   "posts": [
+    {
+      "fecha": "2026-12-12T12:27+01:00",
+      "de": "piloto",
+      "tipo": "reel",
+      "pieza": "Plan de pensiones antes del 31 de diciembre",
+      "likes": 2,
+      "comentarios": 0,
+      "enlace": "https://www.instagram.com/reel/Dg2MUtiyf5F/",
+      "vistas": null
+    },
     {
       "fecha": "2026-12-12T12:17+01:00",
       "de": "a mano",
@@ -451,15 +461,6 @@
       "likes": 11,
       "comentarios": 0,
       "enlace": "https://www.instagram.com/p/DgXXgRgiHor/"
-    },
-    {
-      "fecha": "2026-11-30T11:24+01:00",
-      "de": "a mano",
-      "tipo": "carrusel",
-      "pieza": "El petróleo cae un 15 % en noviembre, Nvidia un 26 % y Japón prepara o",
-      "likes": 9,
-      "comentarios": 0,
-      "enlace": "https://www.instagram.com/p/DgXLuSACF3n/"
     }
   ]
 }
