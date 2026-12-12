@@ -2,11 +2,11 @@
 
 **Seguidores: 958** (-2 desde el 11-12)
 
-Actualizado: 12-12-2026 17:00 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 12-12-2026 18:00 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
-| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 10 |
+| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 24 |
 | 12-12 14:01 | piloto | reel | [A tus padres el plazo fijo les daba un 9,5 %](https://www.instagram.com/reel/Dg2XDEYhC2Y/) | 0 | 0 | — |
 | 12-12 12:27 | piloto | reel | [Plan de pensiones antes del 31 de diciembre](https://www.instagram.com/reel/Dg2MUtiyf5F/) | 2 | 0 | — |
 | 12-12 12:17 | a mano | carrusel | [—](https://www.instagram.com/p/Dg2LTK9CFWC/) | 0 | 0 | — |
