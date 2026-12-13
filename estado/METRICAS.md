@@ -1,25 +1,25 @@
 # Resultados en Instagram
 
-**Seguidores: 958** (-2 desde el 11-12)
+**Seguidores: 959** (+1 desde el 12-12)
 
-Actualizado: 12-12-2026 23:59 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
+Actualizado: 13-12-2026 10:51 (cada hora). «piloto» = lo publica el piloto automático; «a mano» = lo sube Pablo.
 
 | Fecha | De | Tipo | Pieza | Likes | Coment. | Vistas |
 |---|---|---|---|---|---|---|
-| 12-12 21:27 | piloto | reel | [1,1 billones parados en el banco](https://www.instagram.com/reel/Dg3KI6-Niwt/) | 1 | 0 | 134 |
-| 12-12 20:53 | a mano | carrusel | [—](https://www.instagram.com/p/Dg3GZJtCLQB/) | 1 | 0 | — |
-| 12-12 20:05 | piloto | reel | [¿Qué haces con la paga extra?](https://www.instagram.com/reel/Dg3AwA9hIxn/) | 2 | 0 | 139 |
+| 12-12 21:27 | piloto | reel | [1,1 billones parados en el banco](https://www.instagram.com/reel/Dg3KI6-Niwt/) | 1 | 0 | 146 |
+| 12-12 20:53 | a mano | carrusel | [—](https://www.instagram.com/p/Dg3GZJtCLQB/) | 3 | 0 | — |
+| 12-12 20:05 | piloto | reel | [¿Qué haces con la paga extra?](https://www.instagram.com/reel/Dg3AwA9hIxn/) | 2 | 0 | 168 |
 | 12-12 18:02 | piloto | reel | [El rally de Papá Noel](https://www.instagram.com/reel/Dg2ysM1hjcM/) | 0 | 0 | — |
-| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 46 |
+| 12-12 16:40 | piloto | reel | [La Lotería de Navidad, con números](https://www.instagram.com/reel/Dg2pS07uHoB/) | 0 | 0 | 59 |
 | 12-12 14:01 | piloto | reel | [A tus padres el plazo fijo les daba un 9,5 %](https://www.instagram.com/reel/Dg2XDEYhC2Y/) | 0 | 0 | — |
-| 12-12 12:27 | piloto | reel | [Plan de pensiones antes del 31 de diciembre](https://www.instagram.com/reel/Dg2MUtiyf5F/) | 2 | 0 | — |
+| 12-12 12:27 | piloto | reel | [Plan de pensiones antes del 31 de diciembre](https://www.instagram.com/reel/Dg2MUtiyf5F/) | 3 | 0 | — |
 | 12-12 12:17 | a mano | carrusel | [—](https://www.instagram.com/p/Dg2LTK9CFWC/) | 0 | 0 | — |
-| 12-12 11:25 | piloto | reel | [El jueves decide el BCE, y esto te toca](https://www.instagram.com/reel/Dg2FRkrt8GB/) | 1 | 0 | — |
+| 12-12 11:25 | piloto | reel | [El jueves decide el BCE, y esto te toca](https://www.instagram.com/reel/Dg2FRkrt8GB/) | 2 | 0 | — |
 | 11-12 21:12 | piloto | reel | [¿Y el resumen de tu dinero?](https://www.instagram.com/reel/Dg0jjXlhjRP/) | 2 | 0 | — |
 | 11-12 14:01 | piloto | carrusel | [Resumen del mercado, Wall Street cae un 3 % y el mercado se pregunta quién paga la IA](https://www.instagram.com/p/DgzyYRZlHq4/) | 0 | 0 | — |
 | 11-12 12:56 | piloto | carrusel | [Bonos se disparan y la IA hunde la tecnología](https://www.instagram.com/p/Dgzq-VYFAC1/) | 1 | 0 | — |
 | 11-12 11:55 | piloto | carrusel | [La Fed sube los tipos al 4–4,25 %](https://www.instagram.com/p/Dgzj9EWjCwR/) | 1 | 0 | — |
-| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 252 |
+| 11-12 10:35 | piloto | reel | [Las cuentas de Nvidia, y por qué te tocan](https://www.instagram.com/reel/DgzayJ4ygeh/) | 0 | 0 | 253 |
 | 11-12 10:33 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaqyViIMI/) | 5 | 2 | — |
 | 11-12 10:28 | a mano | carrusel | [—](https://www.instagram.com/p/DgzaIzViKht/) | 1 | 0 | — |
 | 10-12 19:10 | a mano | carrusel | [—](https://www.instagram.com/p/Dgxw_u4CPYE/) | 2 | 0 | — |
