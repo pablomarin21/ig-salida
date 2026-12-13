@@ -4,6 +4,7 @@ Lo escribe el piloto automático después de cada post.
 
 | Fecha | Línea | Tipo | Pieza | Enlace |
 |---|---|---|---|---|
+| 13-12-2026 10:51 | Educativo | reel | Rosa y lo seguro | https://www.instagram.com/reel/Dg4mVdrzFer/ |
 | 12-12-2026 21:26 | Educativo | reel | 1,1 billones parados en el banco | https://www.instagram.com/reel/Dg3KI6-Niwt/ |
 | 12-12-2026 20:03 | Vender | reel | ¿Qué haces con la paga extra? | https://www.instagram.com/reel/Dg3AwA9hIxn/ |
 | 12-12-2026 18:01 | Educativo | reel | El rally de Papá Noel | https://www.instagram.com/reel/Dg2ysM1hjcM/ |
